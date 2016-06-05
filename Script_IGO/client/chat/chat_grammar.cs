@@ -33,6 +33,8 @@ function NMH_Grammar(%msg)
 	
 	while((%tokens = nextToken(%tokens, "next", ",")) !$= "")
 		if(%first $= %next)
-			return %msg @ "?";		
-	return %msg @ ".";
+			return %msg @ "?";
+
+	if(%count > 1)
+		return %msg @ ".";
 }
