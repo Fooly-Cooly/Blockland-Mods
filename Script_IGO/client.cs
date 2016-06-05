@@ -10,7 +10,8 @@ exec("./client/igo_chathook.cs");
 exec("./client/UI/igo.gui");
 
 //--Chat Hooks-------------------
-exec("./client/chat/chat_eval.cs");
+exec("./client/chat/chat_exec.cs");
+exec("./client/chat/chat_scriptdump.cs");
 exec("./client/chat/chat_grammar.cs");
 exec("./client/chat/chat_link.cs");
 
