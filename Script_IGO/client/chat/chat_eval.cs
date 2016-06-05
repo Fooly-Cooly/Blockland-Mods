@@ -1,11 +1,6 @@
-if(!$ChatHook::SexeC)
-{
-	$ChatHook::Send[$ChatHook::Send::Num] = "sexec";
-	$ChatHook::Send::Num++;
-	$ChatHook::SexeC++;
-}
+//IGO_RegisterChatHook("NMH_Exec");
 
-function sexec(%msg)
+function NMH_Exec(%msg)
 {
 	if(%Msg !$= "" && strstr(%msg,"Sexec") != -1)
 	{

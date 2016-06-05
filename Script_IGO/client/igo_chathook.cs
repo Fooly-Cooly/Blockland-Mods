@@ -1,12 +1,23 @@
-$ChatHook::Num = 0;
-$ChatHook[$ChatHook::Num] = "";
-
 function IGO_AdminChat(%val)
 {
-	if(!%val) return;
-	newMessageHud.channel = "Admin";
-	NMH_Channel.setValue("\c2Admin:");
-	canvas.pushdialog("newMessageHud");
+	if(!%val)
+	{
+		newMessageHud.channel = "Admin";
+		NMH_Channel.setValue("\c2Admin:");
+		canvas.pushdialog("newMessageHud");
+	}
+}
+
+function IGO_RegisterChatHook(%hook)
+{
+	if(!$ChatHook::Num)
+		$ChatHook::Num = 0;
+	if(!$ChatHook::Send[%hook])
+	{
+		$ChatHook::Send[%hook] = 2;
+		$ChatHook::Send[$ChatHook::Num] = %hook;
+		$ChatHook::Num++;
+	}
 }
 
 package IGO_ChatHook
@@ -15,41 +26,28 @@ package IGO_ChatHook
 	{
 		%this.updatePosition();
 		%this.updateTypePosition();
+		Parent::onWake(%this);
 	}
 
 	function NMH_Type::send(%this)
 	{
-		%msg = %this.getValue();
-		if(%msg $= "") return;
-		if(newMessageHud.channel $= "Admin")
-		{
-			commandToServer('AdminMessageSent',%this.getValue());
-			commandToServer('stopTalking');
-		}
-		else
-		{
-			%first = getSubStr(%msg,0,1);
-			if(%first $= "!")
+		if((%msg = %this.getValue()) !$= "")
+			switch$(getSubStr(%msg, 0, 1))
 			{
-				%arg = strReplace(restWords(%msg)," ",","); 
-				%cmd = getSubStr(%msg,1,strlen(getWord(%msg,0)));
-				eval(%cmd@"("@%arg@");");
+				case "!":
+					%arg = strReplace(restWords(%msg), " ", ","); 
+					%cmd = getSubStr(%msg, 1, strlen(getWord(%msg, 0)));
+					eval(%cmd@"("@%arg@");");
+				default:
+					for(%i=0; %i < $ChatHook::Num; %i++)
+					{
+						%hook = $ChatHook::Send[%i];
+						if($ChatHook::Send[%hook] == 2)
+							%msg = (%callback = call(%hook, %msg)) !$= "" ? %callback : %msg;
+					}
 			}
-			else if(%first !$= "/")
-			{
-				for(%i=0;%i<$ChatHook::Num;%i++)
-				{
-					%msg = eval($ChatHook[%i]@"(\""@%msg@"\");");
-				}
-			}
-			%this.setValue(%msg);
-			Parent::Send(%this);
-			NMH_Type.setValue("");
-		}
-		canvas.popdialog(newMessageHud);
+		%this.setValue(%msg);
+		Parent::Send(%this);
 	}
 };
 ActivatePackage(IGO_ChatHook);
-
-exec("./chat/Script_ChatGrammar.cs");
-exec("./chat/Script_LinkChat.cs");

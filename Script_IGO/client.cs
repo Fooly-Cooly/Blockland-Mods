@@ -1,12 +1,18 @@
-echo("\n--------- Initializing IGSO Client ---------");
+echo("\n--------- Initializing IGO Client ---------");
 
 //--Main Scripts----------------
 exec("./client/igo.cs");
 exec("./client/igo_color.cs");
 exec("./client/igo_lists.cs");
+exec("./client/igo_chathook.cs");
 
 //--Graphical User Interface----
 exec("./client/UI/igo.gui");
+
+//--Chat Hooks-------------------
+exec("./client/chat/chat_eval.cs");
+exec("./client/chat/chat_grammar.cs");
+exec("./client/chat/chat_link.cs");
 
 //--Settings and Info-----------
 if(!isFile("Config/Client/IGO/Colors.cs"))
