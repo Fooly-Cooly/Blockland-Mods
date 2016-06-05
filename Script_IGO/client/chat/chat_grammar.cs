@@ -35,6 +35,5 @@ function NMH_Grammar(%msg)
 		if(%first $= %next)
 			return %msg @ "?";
 
-	if(%count > 1)
-		return %msg @ ".";
+	return %count > 1 ? %msg @ "." : %msg;
 }
