@@ -16,6 +16,7 @@
     <a href="#installation--setup">Installation</a> •
     <a href="#technologies--pipeline">Technologies</a> •
     <a href="#heritage--attribution">Attribution</a> •
+    <a href="HISTORY.md">History</a> •
     <a href="#license">License</a>
   </p>
 
