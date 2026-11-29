@@ -1,0 +1,3 @@
+Title: FFC_PlayerForms
+Author: Fooly Cooly
+Custom Player Models plugin for System_FFC. Play as a dog, monkey, or horse.

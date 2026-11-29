@@ -1,0 +1,5 @@
+Title: Fooly Cooly's Colorset
+Author: Fooly Cooly
+A colorset that's a hybrid of the original plus custom.
+Created: July 12, 2008
+Current: November 21, 2026

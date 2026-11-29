@@ -1,0 +1,5 @@
+Title: StaticMap_Bedroom_Vanilla
+Author: Eric Hartman (Original DIF), ported by Fooly Cooly
+The authentic vanilla Bedroom map from Blockland Alpha, ported to modern Blockland v21+ as a static shape map for System_StaticMaps.
+Created: December 22, 2004
+Current: November 29, 2026

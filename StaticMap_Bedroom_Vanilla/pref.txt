@@ -1,0 +1,2 @@
+SpawnPosition 83.3861 -94.3676 287.448
+UseClock 0

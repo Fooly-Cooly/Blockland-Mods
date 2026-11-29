@@ -1,0 +1,3 @@
+Title: FFC_AdminOrb
+Author: Fooly Cooly
+Admin Orb Customizer plugin for System_FFC. Adds Rainbow and custom particle orbs.

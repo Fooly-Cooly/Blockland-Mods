@@ -1,0 +1,16 @@
+# Auto-detect text files and normalize line endings
+* text=auto
+
+# Blockland / Torque Engine Assets
+*.dts binary
+*.dif binary
+*.dsq binary
+*.blend binary
+
+# Textures and Images
+*.png binary
+*.jpg binary
+*.bmp binary
+
+# Audio
+*.wav binary

@@ -1,0 +1,5 @@
+Title: Varying Minigun
+Author: Fooly Cooly (based on Minigun by Space Guy & Bushido)
+A rapid-fire minigun capable of switching between various projectiles on the fly!
+Created: June 26, 2014
+Current: November 21, 2026

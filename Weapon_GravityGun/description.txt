@@ -1,0 +1,5 @@
+Title: Gravity Gun
+Author: Space Guy, updated by Fooly Cooly
+A Half-Life 2 styled Gravity Gun capable of manipulating and launching vehicles, props, and bots!
+Created: September 14, 2008
+Current: November 21, 2026

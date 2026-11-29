@@ -1,0 +1,5 @@
+Title: Female Player
+Author: Mega Science / Fooly Cooly
+Age of Time player port.
+Ported: April 16, 2011
+Current: November 21, 2026

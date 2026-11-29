@@ -1,0 +1,3 @@
+Title: FFC_Hats
+Author: Fooly Cooly
+Hats and Custom Heads plugin for System_FFC. Adds Majora's Mask, Shell Hat, Beak, and custom heads.

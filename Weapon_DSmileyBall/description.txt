@@ -1,0 +1,5 @@
+Title: D-Smiley Ball
+Author: Masterlegodude
+A bouncy ball with a :D face on it, based on the bouncy ball from this video http://www.youtube.com/watch?v=1lqUf494TTo
+Created: May 17, 2008
+Current: November 21, 2026

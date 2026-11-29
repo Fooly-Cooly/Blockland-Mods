@@ -1,0 +1,26 @@
+//--- OBJECT WRITE BEGIN ---
+         new MissionAreaEditor(AreaEditor) {
+            profile = "GuiDefaultProfile";
+            horizSizing = "right";
+            vertSizing = "bottom";
+            position = "2 22";
+            extent = "256 256";
+            minExtent = "8 8";
+            visible = "1";
+            wrap = "0";
+            squareBitmap = "1";
+            enableEditing = "0";
+            renderCamera = "1";
+            handleFrameColor = "255 255 255 255";
+            handleFillColor = "0 0 0 255";
+            defaultObjectColor = "0 255 0 100";
+            waterObjectColor = "0 0 255 100";
+            missionBoundsColor = "255 0 0 255";
+            cameraColor = "255 0 0 255";
+            enableMirroring = "0";
+            mirrorIndex = "0";
+            mirrorLineColor = "255 0 255 255";
+            mirrorArrowColor = "255 0 255 128";
+         };
+
+//--- OBJECT WRITE END ---

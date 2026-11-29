@@ -1,0 +1,5 @@
+Title: Scene Editor
+Author: GarageGames, updated for Blockland by Fooly Cooly
+The classic Torque Game Engine World Editor, Object Inspector, GUI Editor, and Particle Editor packaged as a client add-on.
+Created: July 5, 2009
+Current: November 21, 2026
